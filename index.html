@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0b0f">
+  <meta name="description" content="SITEVAULT — a 3D building intelligence workspace">
+  <title>SITEVAULT — Building Intelligence</title>
+</head>
+<body>
+  <!-- full-screen WebGL world (floor rings, particles, hero building) -->
+  <div id="world" aria-hidden="true"></div>
+
+  <!-- 2D → 3D intro overlay -->
+  <section id="intro" class="intro" aria-label="SITEVAULT introduction" hidden>
+    <header class="intro-top">
+      <span class="brand-icon"><span class="cube"><i class="f f1">S</i><i class="f f2"></i><i class="f f3"></i><i class="f f4"></i><i class="f f5"></i><i class="f f6"></i></span></span>
+      <span class="intro-brand">SITE<span>VAULT</span></span>
+      <button id="skip-intro" class="intro-skip" type="button">Skip intro ›</button>
+    </header>
+
+    <div class="intro-body">
+      <ol class="intro-steps">
+        <li data-step><b>01</b><span>Blueprint<small>The flat 2D plan</small></span></li>
+        <li data-step><b>02</b><span>Extrude<small>Rising into 3D</small></span></li>
+        <li data-step><b>03</b><span>Digital twin<small>Explore every layer</small></span></li>
+      </ol>
+      <h1 class="intro-title">Your building.<br><em>Its complete memory.</em></h1>
+      <p class="intro-copy">Document every wall, pipe and conduit before it disappears behind the finish — then step inside it in 3D.</p>
+      <div class="intro-actions">
+        <button id="enter-workspace" class="btn primary big" type="button">Enter workspace <span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+
+    <div class="intro-progress" aria-hidden="true"><span id="intro-bar"></span></div>
+  </section>
+
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
